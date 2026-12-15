@@ -21,7 +21,7 @@ msgstr ""
 
 #: ../LXDE.desktop.in.in.h:1
 msgid "LXDE - Lightweight X11 desktop environment"
-msgstr "LXDE - Lightweight X11 desktop environment"
+msgstr "LXDE – resurssnål X11-skrivbordsmiljö"
 
 #: ../lxde-logout.desktop.in.h:1
 msgid "Logout"
@@ -33,7 +33,7 @@ msgstr "Logga ut, stäng av eller starta om"
 
 #: ../lxde-screenlock.desktop.in.h:1
 msgid "ScreenLock"
-msgstr "LåsSkärm"
+msgstr "Lås skärm"
 
 #: ../lxde-screenlock.desktop.in.h:2
 msgid "Lock your screen"
